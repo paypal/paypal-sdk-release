@@ -75,6 +75,6 @@
     "@paypal/legal-components": "1.2.2",
     "@paypal/messaging-components": "1.101.0",
     "@paypal/muse-components": "1.3.98",
-    "@paypal/sdk-client": "4.0.205"
+    "@paypal/sdk-client": "4.0.206"
   }
 }
